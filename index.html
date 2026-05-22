@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prakiraan Cuaca Jakarta</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Prakiraan Cuaca Jakarta</h1>
+      <p>Titik Koordinat: -6.2, 106.8</p>
+      
+      <!-- Filter Hari -->
+      <div class="filter-container">
+        <label for="day-filter">Pilih Hari:</label>
+        <select id="day-filter" disabled>
+          <option>Memuat data...</option>
+        </select>
+      </div>
+      
+      <!-- Tabel untuk menampilkan data -->
+      <table id="weather-table">
+        <thead>
+          <tr>
+            <th>Waktu</th>
+            <th>Suhu (°C)</th>
+            <th>Cuaca</th>
+          </tr>
+        </thead>
+        <tbody id="weather-body">
+          <tr>
+            <td colspan="3" class="loading">Memuat data cuaca...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
